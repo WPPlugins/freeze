@@ -5,7 +5,7 @@ Description: It freezes your installation to protect it even if you have old sof
 Author: Jose Mortellaro
 Author URI: https://josemortellaro.com
 Domain Path: /languages/
-Version: 0.0.1
+Version: 0.0.2
 */
 /*  This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -134,7 +134,7 @@ add_action( 'init',function(){
 			<?php
 			exit;
 		}
-		$_GET = $_POST = $_REQUEST = $_SESSION = array();
+		$_GET = $_POST = $_REQUEST = $_SESSION = $_FILES = $_ENV = array();
 	}
 	if( isset( $_SERVER["PHP_SELF"] ) ){
 		$_SERVER["PHP_SELF"] = htmlspecialchars( $_SERVER["PHP_SELF"] ); //prevent XSS

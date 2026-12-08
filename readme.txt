@@ -1,9 +1,10 @@
-=== Freeze ===
+=== Freeze | The protection for abandoned websites ===
 Contributors: giuse
+Donate link: buymeacoffee.com/josem
 Tags: security, updates, static, frozen
 Requires at least: 4.6
-Tested up to: 5.9.3
-Stable tag: 0.0.1
+Tested up to: 7.2
+Stable tag: 0.0.2
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -34,7 +35,7 @@ It will be even not possible to log in after the log-in cookies expire.
 <strong>The only way to log in again is by renaming the folder of this plugin using <a href="https://wordpress.org/support/article/ftp-clients/" target="_blank">FTP</a>, or by adding this line of code in wp-config.php before the comment /* That's all, stop editing! Happy blogging. */:</strong>
 
 `
-define( 'FREEZE_OFF',false );
+define( 'FREEZE_OFF',true );
 `
 
 <strong>IF YOU DON'T KNOW HOW TO USE FTP, DON'T INSTALL THIS PLUGIN.</strong>
@@ -61,6 +62,9 @@ If there is something that works after installing this plugin, open a thread on 
 
 
 == Changelog ==
+
+= 0.0.2 =
+* Added; neutralized $_FILES and $_ENV
 
 = 0.0.1 =
 * First release
